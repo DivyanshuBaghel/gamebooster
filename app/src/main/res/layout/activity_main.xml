@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background_color"
+    tools:context=".MainActivity">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎮 Game Booster"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_color"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- App Selection Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select a game to boost:"
+        android:textSize="16sp"
+        android:textColor="@color/text_color"
+        android:layout_marginBottom="8dp" />
+
+    <ListView
+        android:id="@+id/appListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/list_background"
+        android:divider="@color/divider_color"
+        android:dividerHeight="1dp"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Performance Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/boostButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🚀 BOOST &amp; LAUNCH"
+            android:textStyle="bold"
+            android:background="@drawable/boost_button_background"
+            android:textColor="@android:color/white"
+            android:layout_marginEnd="8dp"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/optimizeButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="⚡ OPTIMIZE"
+            android:textStyle="bold"
+            android:background="@drawable/optimize_button_background"
+            android:textColor="@android:color/white"
+            android:layout_marginStart="8dp"
+            android:enabled="false" />
+
+    </LinearLayout>
+
+    <!-- Overlay Control -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/overlayToggleButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📊 Show Performance Overlay"
+            android:textStyle="bold"
+            android:background="@drawable/info_background"
+            android:textColor="@color/text_color"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/testOptimizationsButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🧪 Test Optimizations"
+            android:textStyle="bold"
+            android:background="@drawable/info_background"
+            android:textColor="@color/text_color"
+            android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Status Text -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ready to boost your games!"
+        android:textSize="14sp"
+        android:textColor="@color/status_color"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Performance Info -->
+    <TextView
+        android:id="@+id/performanceInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Memory: 0% used (0 MB free)\nStatus: Normal"
+        android:textSize="12sp"
+        android:textColor="@color/info_color"
+        android:gravity="center"
+        android:background="@drawable/info_background"
+        android:padding="12dp" />
+
+</LinearLayout>
